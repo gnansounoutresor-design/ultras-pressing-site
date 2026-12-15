@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111719">
+  <meta name="description" content="Ultras Pressing pour chaussures à Godomey. Contactez-nous pour le nettoyage de vos baskets et chaussures." />
+  <title>Ultras Pressing pour chaussures — Godomey</title>
+  <style>
+    :root{--ink:#111719;--paper:#f4f1e8;--lime:#d7f45b;--muted:#9ca7a4;--line:rgba(255,255,255,.13);--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+    a{color:inherit;text-decoration:none}.shell{width:min(1160px,calc(100% - 48px));margin:auto}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em}.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--lime);color:var(--ink);font-size:17px;font-weight:1000;transform:rotate(-7deg)}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em;margin-top:-2px}.nav{display:flex;gap:28px;color:#d3d8d3;font-size:13px}.nav a:hover{color:var(--lime)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 19px;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:850;font-size:13px;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px);background:#e4ff79}.button.ghost{background:transparent;color:var(--paper);border:1px solid var(--line)}.button.ghost:hover{border-color:var(--lime);color:var(--lime)}
+    .hero{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:65px;padding:72px 0 88px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--lime);font-weight:800;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.eyebrow:before{content:"";width:26px;height:2px;background:var(--lime)}h1{font-size:clamp(48px,6.8vw,82px);line-height:.98;letter-spacing:-.065em;margin:20px 0 22px;max-width:650px}h1 em{font-style:normal;color:var(--lime)}.intro{color:#b5bfba;font-size:17px;max-width:475px;margin:0 0 28px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.trust{display:flex;align-items:center;gap:12px;margin-top:28px;color:#aeb7b4;font-size:12px}.stars{color:var(--lime);letter-spacing:2px;font-size:15px}.hero-art{position:relative;min-height:440px}.photo-main{position:absolute;inset:12px 50px 8px 4px;border-radius:23px;overflow:hidden;transform:rotate(-2deg);border:1px solid rgba(255,255,255,.15);background:#28302d}.photo-main img{width:100%;height:100%;object-fit:cover;object-position:center}.photo-main:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(9,14,15,.8))}.photo-label{position:absolute;z-index:2;left:28px;bottom:27px;color:white;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}.photo-label b{display:block;color:var(--lime);font-size:26px;letter-spacing:-.04em;text-transform:none;margin-top:3px}.rating-card{position:absolute;right:0;top:31px;z-index:3;background:var(--paper);color:var(--ink);padding:16px 18px;border-radius:16px;box-shadow:0 16px 45px #0007;transform:rotate(3deg)}.rating-card strong{font-size:26px;letter-spacing:-.06em}.rating-card span{display:block;color:#6b7571;font-size:10px}.rating-card .mini-stars{color:#6f8c00;font-size:12px;letter-spacing:2px}.sticker{position:absolute;right:4px;bottom:25px;z-index:3;width:136px;height:136px;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--lime);color:var(--ink);font-size:12px;line-height:1.15;font-weight:900;transform:rotate(10deg);border:5px solid var(--ink);outline:1px solid var(--lime)}.sticker b{font-size:27px;display:block;letter-spacing:-.08em}
+    .ticker{border-block:1px solid var(--line);overflow:hidden;color:var(--lime);font-weight:900;text-transform:uppercase;letter-spacing:.13em;font-size:12px}.ticker-in{display:flex;justify-content:space-around;gap:30px;padding:15px 0;white-space:nowrap}.ticker span:after{content:"✳";margin-left:38px;color:#f4f1e8}
+    section{padding:82px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:28px;margin-bottom:34px}.kicker{font-size:11px;color:var(--lime);font-weight:850;letter-spacing:.16em;text-transform:uppercase}h2{font-size:clamp(34px,4.3vw,52px);line-height:1.03;letter-spacing:-.055em;margin:9px 0 0}.section-note{max-width:335px;color:var(--muted);font-size:14px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.service{border:1px solid var(--line);border-radius:18px;padding:25px;min-height:205px;background:linear-gradient(145deg,#1a2223,#141a1b)}.service-num{color:var(--lime);font-size:11px;font-weight:900;letter-spacing:.1em}.service h3{font-size:20px;letter-spacing:-.03em;margin:35px 0 8px}.service p{color:var(--muted);font-size:13px;margin:0;max-width:290px}
+    .gallery{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:14px}.gallery figure{margin:0;position:relative;height:285px;overflow:hidden;border-radius:17px;background:#222}.gallery figure:first-child{height:330px}.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.gallery figure:hover img{transform:scale(1.04)}.gallery figcaption{position:absolute;inset:auto 0 0;padding:35px 18px 16px;background:linear-gradient(transparent,#0b1010cc);font-size:12px;font-weight:750}.gallery figcaption span{color:var(--lime)}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.step{padding:25px 26px 25px 0}.step+.step{border-left:1px solid var(--line);padding-left:26px}.step b{display:block;color:var(--lime);font-size:12px;letter-spacing:.13em}.step h3{margin:25px 0 7px;font-size:19px}.step p{margin:0;color:var(--muted);font-size:13px;max-width:280px}
+    .contact{background:var(--paper);color:var(--ink);padding:62px;border-radius:25px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}.contact .kicker{color:#627900}.contact h2{max-width:580px}.contact p{color:#58615d;max-width:530px}.contact-actions{display:flex;flex-direction:column;gap:10px}.contact .button{background:var(--ink);color:var(--paper)}.contact .button.ghost{border-color:#ccd0c5;color:var(--ink)}.contact .button.ghost:hover{border-color:#6a7f13;color:#506500}.details{display:flex;flex-wrap:wrap;gap:28px;margin-top:25px;font-size:13px}.details strong{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#6a746f;margin-bottom:3px}.details a{text-decoration:underline;text-underline-offset:3px}
+    footer{padding:32px 0 95px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:20px}.foot-brand{color:var(--paper);font-weight:850;letter-spacing:.05em}.mobile-cta{display:none}
+    @media(max-width:800px){.shell{width:min(100% - 34px,560px)}.nav{display:none}.topbar{height:68px}.topbar>.button{padding:11px 14px;font-size:11px}.hero{grid-template-columns:1fr;gap:25px;padding:56px 0 56px}.hero-art{min-height:360px;order:2}.photo-main{inset:7px 28px 4px 4px}.rating-card{right:0;top:17px}.sticker{right:-1px;bottom:14px;width:112px;height:112px}.intro{font-size:15px}.section-head{display:block}.section-note{margin-top:14px}.services{grid-template-columns:1fr}.service{min-height:auto;padding:21px}.service h3{margin:21px 0 7px}.gallery{grid-template-columns:1fr 1fr}.gallery figure,.gallery figure:first-child{height:230px}.gallery figure:first-child{grid-column:1/-1;height:265px}.steps{grid-template-columns:1fr}.step,.step+.step{padding:22px 0;border-left:0}.step+.step{border-top:1px solid var(--line)}.step h3{margin:11px 0 5px}.contact{padding:30px 23px;grid-template-columns:1fr}.contact-actions{flex-direction:row;flex-wrap:wrap}.details{gap:17px}.mobile-cta{display:flex;position:fixed;z-index:10;bottom:10px;left:12px;right:12px;gap:9px;padding:8px;background:#101617eb;backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px}.mobile-cta .button{flex:1;padding:12px 8px;font-size:12px}footer{padding-bottom:105px;display:block}footer span{display:block;margin-top:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="shell topbar">
+    <a class="brand" href="#accueil" aria-label="Ultras Pressing, accueil"><span class="brand-mark">U</span><span>ULTRAS<small>SHOE CARE · GODOMEY</small></span></a>
+    <nav class="nav" aria-label="Navigation"><a href="#services">Services</a><a href="#galerie">Galerie</a><a href="#contact">Nous trouver</a></nav>
+    <a class="button" href="https://wa.me/229169066477">WhatsApp&nbsp; ↗</a>
+  </header>
+
+  <main id="accueil">
+    <div class="shell hero">
+      <div>
+        <div class="eyebrow">Pressing spécialisé · Godomey</div>
+        <h1>Redonne du <em>style</em><br>à tes sneakers.</h1>
+        <p class="intro">Un pressing dédié aux chaussures, à Godomey. Contacte Ultras pour confier tes baskets à un nettoyage soigné.</p>
+        <div class="hero-actions"><a class="button" href="https://wa.me/229169066477">Demander un nettoyage&nbsp; ↗</a><a class="button ghost" href="https://maps.google.com/?daddr=6.4031725%2C2.3029152">Voir l’itinéraire&nbsp; ↗</a></div>
+        <div class="trust"><span class="stars">★★★★★</span><span><b style="color:#f4f1e8">4,3/5</b> sur Google · 4 avis</span></div>
+      </div>
+      <div class="hero-art" aria-label="Photos de chaussures confiées au pressing">
+        <div class="photo-main"><img src="assets/collection-sneakers.jpg" alt="Baskets déposées pour leur nettoyage, photo de la fiche Google Maps"><div class="photo-label">Soin des chaussures<b>Une paire à la fois.</b></div></div>
+        <div class="rating-card"><strong>4,3</strong><div class="mini-stars">★★★★★</div><span>avis Google</span></div>
+        <div class="sticker"><span><b>09–17</b>OUVERT<br>TOUS LES JOURS*</span></div>
+      </div>
+    </div>
+
+    <div class="ticker"><div class="shell ticker-in"><span>Sneaker care</span><span>Godomey · Bénin</span><span>Ultras Pressing</span><span>Prends soin de tes paires</span></div></div>
+
+    <section class="shell" id="services">
+      <div class="section-head"><div><div class="kicker">Le service</div><h2>Propre. Frais.<br>Prêt à repartir.</h2></div><p class="section-note">Ultras Pressing est référencé comme pressing pour chaussures à Godomey. Écris directement à l’équipe pour connaître les options et les tarifs.</p></div>
+      <div class="services">
+        <article class="service"><span class="service-num">01 / NETTOYAGE</span><h3>Nettoyage de chaussures</h3><p>Confie tes baskets au spécialiste et demande le traitement adapté à ta paire.</p></article>
+        <article class="service"><span class="service-num">02 / ENTRETIEN</span><h3>Un soin selon la paire</h3><p>Envoie une photo de tes chaussures pour demander conseil avant de les déposer.</p></article>
+        <article class="service"><span class="service-num">03 / CONTACT DIRECT</span><h3>Un devis sur WhatsApp</h3><p>Contacte Ultras pour le prix, le délai et les modalités de dépôt ou de retrait.</p></article>
+      </div>
+    </section>
+
+    <section class="shell" id="galerie">
+      <div class="section-head"><div><div class="kicker">La galerie</div><h2>Des paires qui ont<br>de la personnalité.</h2></div><p class="section-note">Photos visibles sur la fiche Google Maps partagée. Les visuels de cette maquette en sont des recadrages.</p></div>
+      <div class="gallery">
+        <figure><img src="assets/sneaker-detail.jpg" alt="Sneaker multicolore visible dans les photos Google Maps"><figcaption><span>01</span> · Un modèle iconique</figcaption></figure>
+        <figure><img src="assets/white-sneakers.jpg" alt="Chaussures claires visibles dans les photos Google Maps"><figcaption><span>02</span> · Les détails comptent</figcaption></figure>
+        <figure><img src="assets/collection-sneakers.jpg" alt="Plusieurs paires déposées au pressing, photo Google Maps"><figcaption><span>03</span> · Chaque paire son histoire</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="shell">
+      <div class="section-head"><div><div class="kicker">Simple comme bonjour</div><h2>Comment ça marche ?</h2></div></div>
+      <div class="steps"><article class="step"><b>ÉTAPE 01</b><h3>Envoie une photo</h3><p>Montre ta paire sur WhatsApp et demande le tarif et le délai.</p></article><article class="step"><b>ÉTAPE 02</b><h3>Dépose tes chaussures</h3><p>Rends-toi à Godomey après avoir confirmé les modalités avec la boutique.</p></article><article class="step"><b>ÉTAPE 03</b><h3>Récupère ta paire</h3><p>L’équipe te confirme quand tes chaussures sont prêtes.</p></article></div>
+    </section>
+
+    <section class="shell" id="contact">
+      <div class="contact">
+        <div><div class="kicker">Passe nous voir</div><h2>Ta prochaine paire propre est à Godomey.</h2><p>Appelle ou écris avant de te déplacer pour confirmer les horaires, le tarif et le point de rendez-vous exact.</p>
+          <div class="details"><div><strong>Adresse</strong>Code Plus C833+FCW, Godomey</div><div><strong>Téléphone</strong><a href="tel:+229169066477">+229 01 69 06 64 77</a></div><div><strong>Horaires indiqués</strong>09 h–17 h, tous les jours*</div></div>
+        </div>
+        <div class="contact-actions"><a class="button" href="https://wa.me/229169066477">Écrire sur WhatsApp&nbsp; ↗</a><a class="button ghost" href="https://maps.google.com/?daddr=6.4031725%2C2.3029152">Ouvrir Google Maps&nbsp; ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell"><span class="foot-brand">ULTRAS PRESSING POUR CHAUSSURES</span><span>*Horaires listés dans un annuaire professionnel ; à confirmer par téléphone. Maquette de présentation — les textes de services et modalités sont à valider par la boutique.</span></footer>
+  <div class="mobile-cta"><a class="button" href="https://wa.me/229169066477">WhatsApp&nbsp; ↗</a><a class="button ghost" href="https://maps.google.com/?daddr=6.4031725%2C2.3029152">Itinéraire&nbsp; ↗</a></div>
+</body>
+</html>
+
